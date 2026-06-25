@@ -57,8 +57,7 @@ app.get('*', (req, res) => {
     }
 
     // Final File Path Construct Karna
-    // const finalFilePath = path.join(__dirname, '../views', targetFolder, requestedPath);
-    const finalFilePath = path.join(process.cwd(), 'views', targetFolder, requestedPath);
+    const finalFilePath = path.join(__dirname, '../views', targetFolder, requestedPath);
 
     // File ko send karna, agar file nahi milti toh 404 handler
     res.sendFile(finalFilePath, (err) => {
