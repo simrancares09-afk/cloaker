@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenSpot – Discover Sustainable Places Near You</title>
+  <meta name="description" content="Your curated directory of eco-friendly restaurants, wellness spaces, organic markets, and sustainable businesses." />
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Custom -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =============================================
+     NAVBAR
+     ============================================= -->
+<nav class="navbar navbar-expand-lg navbar-main">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand me-4" href="index.html">
+      <div class="brand-logo">
+        <i class="bi bi-geo-alt-fill" style="color:var(--green);font-size:1.2rem;"></i>
+        Green<span>Spot</span><span class="brand-dot"></span>
+      </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto gap-1">
+        <li class="nav-item">
+          <a class="nav-link nav-link-custom active" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link nav-link-custom" href="explore.html">Explore</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link nav-link-custom dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Browse Categories
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg" style="border-radius:10px;min-width:220px;">
+            <li><a class="dropdown-item py-2" href="explore.html"><i class="bi bi-leaf me-2" style="color:var(--green);"></i>Plant-Based Dining</a></li>
+            <li><a class="dropdown-item py-2" href="explore.html"><i class="bi bi-basket me-2" style="color:var(--green);"></i>Organic Markets</a></li>
+            <li><a class="dropdown-item py-2" href="explore.html"><i class="bi bi-heart-pulse me-2" style="color:var(--green);"></i>Wellness & Spa</a></li>
+            <li><a class="dropdown-item py-2" href="explore.html"><i class="bi bi-bicycle me-2" style="color:var(--green);"></i>Eco Activities</a></li>
+            <li><hr class="dropdown-divider opacity-25"></li>
+            <li><a class="dropdown-item py-2" href="explore.html"><i class="bi bi-grid me-2"></i>All Categories</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link nav-link-custom" href="#">About</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <a class="nav-link-custom" href="explore.html" style="font-size:.85rem;display:flex;align-items:center;gap:.35rem;">
+          <i class="bi bi-search"></i> Search
+        </a>
+        <a class="btn-add-listing" href="#">
+          <i class="bi bi-plus-lg me-1"></i> Add a Listing
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- =============================================
+     HERO
+     ============================================= -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content animate-fade-up">
+      <div class="hero-eyebrow">
+        <i class="bi bi-stars"></i>
+        Curated for conscious explorers
+      </div>
+      <h1 class="hero-title">
+        Find places that<br>
+        <span class="highlight">nourish the planet</span>
+      </h1>
+      <p class="hero-sub">
+        Discover eco-friendly restaurants, organic markets, wellness retreats, and sustainable businesses near you.
+      </p>
+
+      <!-- Search Box -->
+      <div class="search-box animate-fade-up delay-1">
+        <div class="search-input-wrap" style="flex:1.2;">
+          <i class="bi bi-search"></i>
+          <input type="text" placeholder="What are you looking for?" />
+        </div>
+        <div class="search-input-wrap" style="flex:1;">
+          <i class="bi bi-geo-alt"></i>
+          <input type="text" placeholder="Location / City" />
+        </div>
+        <button class="btn-search" onclick="window.location='explore.html'">
+          <i class="bi bi-search me-1"></i> Search
+        </button>
+      </div>
+
+      <!-- Stats -->
+      <div class="hero-stats animate-fade-up delay-2">
+        <div class="hero-stat">
+          <div class="stat-num">12,400+</div>
+          <div class="stat-label">Listings</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">840</div>
+          <div class="stat-label">Cities</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">98K</div>
+          <div class="stat-label">Reviews</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     FEATURED CATEGORIES
+     ============================================= -->
+<section class="section-pad bg-white">
+  <div class="container">
+    <div class="row align-items-end mb-4">
+      <div class="col-lg-7">
+        <p class="section-eyebrow">Explore by category</p>
+        <h2 class="section-title mb-0">What are you looking for today?</h2>
+      </div>
+      <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+        <a href="explore.html" class="text-decoration-none" style="font-size:.88rem;font-weight:600;color:var(--green);">
+          Browse all categories <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-3">
+      <!-- Card 1 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-leaf"></i></div>
+          <h6>Plant-Based Dining</h6>
+          <small>3,210 listings</small>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-basket2"></i></div>
+          <h6>Organic Markets</h6>
+          <small>1,840 listings</small>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-heart-pulse"></i></div>
+          <h6>Wellness & Spa</h6>
+          <small>2,105 listings</small>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-bicycle"></i></div>
+          <h6>Eco Activities</h6>
+          <small>970 listings</small>
+        </div>
+      </div>
+      <!-- Card 5 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-house-heart"></i></div>
+          <h6>Eco Stays</h6>
+          <small>650 listings</small>
+        </div>
+      </div>
+      <!-- Card 6 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-cup-hot"></i></div>
+          <h6>Juice & Smoothie Bars</h6>
+          <small>880 listings</small>
+        </div>
+      </div>
+      <!-- Card 7 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-flower1"></i></div>
+          <h6>Zero-Waste Shops</h6>
+          <small>510 listings</small>
+        </div>
+      </div>
+      <!-- Card 8 -->
+      <div class="col-6 col-md-3">
+        <div class="category-card">
+          <div class="category-icon"><i class="bi bi-tree"></i></div>
+          <h6>Community Gardens</h6>
+          <small>390 listings</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     TRENDING LISTINGS
+     ============================================= -->
+<section class="section-pad" style="background:var(--bg);">
+  <div class="container">
+    <div class="row align-items-end mb-4">
+      <div class="col-lg-7">
+        <p class="section-eyebrow">Top picks this week</p>
+        <h2 class="section-title mb-1">Trending near you</h2>
+        <p class="section-sub">Hand-picked spots loved by our community.</p>
+      </div>
+      <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+        <a href="explore.html" class="text-decoration-none" style="font-size:.88rem;font-weight:600;color:var(--green);">
+          View all listings <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Listing 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="listing-card">
+          <div class="listing-card-img">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="The Green Bowl" loading="lazy" />
+            <span class="listing-badge">Top Rated</span>
+          </div>
+          <div class="listing-card-body">
+            <div class="listing-location"><i class="bi bi-geo-alt-fill"></i> Portland, OR</div>
+            <h3 class="listing-title">The Green Bowl</h3>
+            <div class="d-flex align-items-center">
+              <div class="star-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              </div>
+              <span class="rating-count">4.8 (312 reviews)</span>
+            </div>
+            <p class="listing-desc">Award-winning plant-based bowls with locally sourced ingredients. Zero-waste kitchen — every drop counts.</p>
+            <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Listing 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="listing-card">
+          <div class="listing-card-img">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80" alt="Roots & Remedy" loading="lazy" />
+            <span class="listing-badge badge-amber">New</span>
+          </div>
+          <div class="listing-card-body">
+            <div class="listing-location"><i class="bi bi-geo-alt-fill"></i> Austin, TX</div>
+            <h3 class="listing-title">Roots & Remedy</h3>
+            <div class="d-flex align-items-center">
+              <div class="star-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <span class="rating-count">5.0 (87 reviews)</span>
+            </div>
+            <p class="listing-desc">Holistic wellness café blending herbal tonics, adaptogen lattes, and whole-food snacks. A sanctuary in the city.</p>
+            <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Listing 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="listing-card">
+          <div class="listing-card-img">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=600&q=80" alt="Harvest & Co." loading="lazy" />
+            <span class="listing-badge">Editor's Pick</span>
+          </div>
+          <div class="listing-card-body">
+            <div class="listing-location"><i class="bi bi-geo-alt-fill"></i> Denver, CO</div>
+            <h3 class="listing-title">Harvest & Co.</h3>
+            <div class="d-flex align-items-center">
+              <div class="star-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+              </div>
+              <span class="rating-count">4.4 (228 reviews)</span>
+            </div>
+            <p class="listing-desc">Farm-to-table brunch spot with rotating seasonal menus. Partnered with 12 local farms within 50 miles.</p>
+            <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Listing 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="listing-card">
+          <div class="listing-card-img">
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=600&q=80" alt="Soleil Spa" loading="lazy" />
+            <span class="listing-badge">Wellness</span>
+          </div>
+          <div class="listing-card-body">
+            <div class="listing-location"><i class="bi bi-geo-alt-fill"></i> Sedona, AZ</div>
+            <h3 class="listing-title">Soleil Wellness Spa</h3>
+            <div class="d-flex align-items-center">
+              <div class="star-rating">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              </div>
+              <span class="rating-count">4.7 (194 reviews)</span>
+            </div>
+            <p class="listing-desc">Desert-inspired spa using 100% organic products. Signature vortex healing sessions and plant-medicine facials.</p>
+            <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     HOW IT WORKS
+     ============================================= -->
+<section class="section-pad bg-white">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Simple & free</p>
+      <h2 class="section-title">How GreenSpot works</h2>
+    </div>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div style="width:64px;height:64px;border-radius:16px;background:var(--green-light);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem;font-size:1.6rem;color:var(--green);">
+          <i class="bi bi-search"></i>
+        </div>
+        <h5 style="font-weight:700;font-size:1rem;">Search your area</h5>
+        <p style="color:var(--slate-light);font-size:.88rem;margin:0;">Type in your city or drop a pin. We'll surface the best sustainable spots near you instantly.</p>
+      </div>
+      <div class="col-md-4">
+        <div style="width:64px;height:64px;border-radius:16px;background:#FEF3C7;display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem;font-size:1.6rem;color:var(--amber);">
+          <i class="bi bi-funnel"></i>
+        </div>
+        <h5 style="font-weight:700;font-size:1rem;">Filter & compare</h5>
+        <p style="color:var(--slate-light);font-size:.88rem;margin:0;">Narrow by category, distance, price, or rating. Read real reviews from our verified community.</p>
+      </div>
+      <div class="col-md-4">
+        <div style="width:64px;height:64px;border-radius:16px;background:var(--green-light);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem;font-size:1.6rem;color:var(--green);">
+          <i class="bi bi-check2-circle"></i>
+        </div>
+        <h5 style="font-weight:700;font-size:1rem;">Visit & share</h5>
+        <p style="color:var(--slate-light);font-size:.88rem;margin:0;">Go, explore, and leave a review. Every check-in helps others discover better, greener choices.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     CTA SECTION
+     ============================================= -->
+<section class="cta-section section-pad">
+  <div class="container">
+    <div class="cta-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="section-eyebrow" style="color:var(--green);">Own a sustainable business?</p>
+          <h2 class="cta-title">Get your spot on the map — for free</h2>
+          <p class="cta-sub">
+            Join 12,000+ eco-conscious businesses reaching millions of intentional consumers on GreenSpot. Setup takes under 5 minutes.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#" class="btn-cta-primary">
+              <i class="bi bi-plus-circle me-2"></i>Add Your Listing
+            </a>
+            <a href="#" class="btn-cta-outline">
+              Learn More <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="row g-3">
+            <div class="col-6">
+              <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:1.25rem;">
+                <div style="font-size:1.7rem;font-weight:800;color:var(--white);">2.4M+</div>
+                <div style="font-size:.78rem;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.06em;">Monthly visitors</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:1.25rem;">
+                <div style="font-size:1.7rem;font-weight:800;color:var(--white);">Free</div>
+                <div style="font-size:.78rem;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.06em;">Basic listing</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:1.25rem;">
+                <div style="font-size:1.7rem;font-weight:800;color:var(--amber);">4.9★</div>
+                <div style="font-size:.78rem;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.06em;">Avg. owner rating</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:1.25rem;">
+                <div style="font-size:1.7rem;font-weight:800;color:var(--white);">5 min</div>
+                <div style="font-size:.78rem;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.06em;">Setup time</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     FOOTER
+     ============================================= -->
+<footer class="footer-main">
+  <div class="container">
+    <div class="row g-5">
+      <!-- About -->
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">Green<span>Spot</span></div>
+        <p class="footer-desc">
+          GreenSpot is the world's most trusted directory for eco-friendly, plant-based, and sustainable businesses. Helping conscious consumers find better options since 2018.
+        </p>
+        <div class="footer-social">
+          <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-6">
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="explore.html">Browse Listings</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="detail.html">Listing Detail</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Community -->
+      <div class="col-lg-2 col-md-6">
+        <p class="footer-heading">Community</p>
+        <ul class="footer-links">
+          <li><a href="#">Add a Listing</a></li>
+          <li><a href="#">Write a Review</a></li>
+          <li><a href="#">Sustainability Badge</a></li>
+          <li><a href="#">GreenSpot Forum</a></li>
+          <li><a href="#">Advertise</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-lg-4 col-md-6">
+        <p class="footer-heading">Stay in the loop</p>
+        <p style="font-size:.84rem;color:rgba(255,255,255,.45);margin-bottom:.75rem;">
+          Get weekly curated picks, eco tips, and new listings delivered to your inbox.
+        </p>
+        <div class="newsletter-input-group">
+          <input type="email" placeholder="your@email.com" />
+          <button type="button">Subscribe</button>
+        </div>
+        <p style="font-size:.75rem;color:rgba(255,255,255,.25);margin-top:.6rem;">
+          No spam. Unsubscribe anytime.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2025 GreenSpot, Inc. All rights reserved.</span>
+      <div class="d-flex gap-3 flex-wrap">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

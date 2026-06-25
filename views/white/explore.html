@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Listings – GreenSpot</title>
+  <meta name="description" content="Browse and filter our curated directory of eco-friendly and sustainable places." />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =============================================
+     NAVBAR (identical)
+     ============================================= -->
+<nav class="navbar navbar-expand-lg navbar-main">
+  <div class="container">
+    <a class="navbar-brand me-4" href="index.html">
+      <div class="brand-logo">
+        <i class="bi bi-geo-alt-fill" style="color:var(--green);font-size:1.2rem;"></i>
+        Green<span>Spot</span><span class="brand-dot"></span>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto gap-1">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom active" href="explore.html">Explore</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link nav-link-custom dropdown-toggle" href="#" data-bs-toggle="dropdown">Browse Categories</a>
+          <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg" style="border-radius:10px;min-width:220px;">
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-leaf me-2" style="color:var(--green);"></i>Plant-Based Dining</a></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-basket me-2" style="color:var(--green);"></i>Organic Markets</a></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-heart-pulse me-2" style="color:var(--green);"></i>Wellness & Spa</a></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-bicycle me-2" style="color:var(--green);"></i>Eco Activities</a></li>
+            <li><hr class="dropdown-divider opacity-25"></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-grid me-2"></i>All Categories</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">About</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <a class="nav-link-custom" href="explore.html" style="font-size:.85rem;display:flex;align-items:center;gap:.35rem;">
+          <i class="bi bi-search"></i> Search
+        </a>
+        <a class="btn-add-listing" href="#">
+          <i class="bi bi-plus-lg me-1"></i> Add a Listing
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- =============================================
+     PAGE HEADER
+     ============================================= -->
+<div class="page-header">
+  <div class="container">
+    <h1>Explore Listings</h1>
+    <p>Discovering sustainable spots in <strong style="color:rgba(255,255,255,.75);">All Cities</strong> — refine your search below</p>
+    <div class="explore-search-bar">
+      <i class="bi bi-search"></i>
+      <input type="text" placeholder="Search restaurants, markets, wellness..." value="Plant-based restaurants" />
+      <span style="width:1px;height:18px;background:rgba(255,255,255,.2);"></span>
+      <i class="bi bi-geo-alt" style="color:rgba(255,255,255,.4);"></i>
+      <input type="text" placeholder="City, State" style="max-width:130px;" />
+      <button style="background:var(--green);border:none;color:white;padding:.3rem .75rem;border-radius:6px;font-size:.8rem;font-weight:600;cursor:pointer;white-space:nowrap;">Update</button>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================
+     MAIN CONTENT
+     ============================================= -->
+<section class="section-pad-sm">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- ─── SIDEBAR ─── -->
+      <div class="col-lg-3 col-md-4">
+        <div class="filter-sidebar">
+          <p class="filter-sidebar-title">Filters</p>
+
+          <!-- Special Filters -->
+          <p class="filter-sidebar-title mb-2">Highlights</p>
+          <div class="filter-group">
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" checked /> Top Rated (4.5+)
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> Open Now
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> New Arrivals
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> Free Entry
+            </label>
+          </div>
+
+          <hr class="filter-divider" />
+
+          <!-- Category -->
+          <p class="filter-sidebar-title mb-2">Category</p>
+          <div class="filter-group">
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" checked /> Plant-Based Dining
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> Organic Markets
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> Wellness & Spa
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> Eco Activities
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> Eco Stays
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" class="filter-check" /> Zero-Waste Shops
+            </label>
+          </div>
+
+          <hr class="filter-divider" />
+
+          <!-- Price Range -->
+          <p class="filter-sidebar-title mb-2">Price Range</p>
+          <div class="d-flex gap-2 flex-wrap">
+            <span class="price-tag active">$</span>
+            <span class="price-tag active">$$</span>
+            <span class="price-tag">$$$</span>
+            <span class="price-tag">$$$$</span>
+          </div>
+
+          <hr class="filter-divider" />
+
+          <!-- Distance -->
+          <p class="filter-sidebar-title mb-2">Distance</p>
+          <input type="range" class="distance-slider" min="1" max="50" value="15" id="distRange" oninput="document.getElementById('distVal').textContent=this.value" />
+          <div style="font-size:.82rem;color:var(--slate-light);margin-top:.35rem;">
+            Within <strong id="distVal" style="color:var(--slate);">15</strong> miles
+          </div>
+
+          <hr class="filter-divider" />
+
+          <!-- Rating -->
+          <p class="filter-sidebar-title mb-2">Minimum Rating</p>
+          <div class="filter-group">
+            <label class="filter-label">
+              <input type="radio" name="rating" class="filter-check" /> Any rating
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="rating" class="filter-check" />
+              <span style="color:var(--amber);">★★★★★</span> 5.0
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="rating" class="filter-check" checked />
+              <span style="color:var(--amber);">★★★★</span> 4.0+
+            </label>
+            <label class="filter-label">
+              <input type="radio" name="rating" class="filter-check" />
+              <span style="color:var(--amber);">★★★</span> 3.0+
+            </label>
+          </div>
+
+          <button class="btn-apply-filter">
+            <i class="bi bi-funnel-fill me-1"></i> Apply Filters
+          </button>
+          <div style="text-align:center;margin-top:.75rem;">
+            <button style="background:none;border:none;color:var(--slate-light);font-size:.8rem;cursor:pointer;">Clear all filters</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── RESULTS ─── -->
+      <div class="col-lg-9 col-md-8">
+
+        <!-- Sort Bar -->
+        <div class="sort-bar">
+          <p class="result-count mb-0"><strong>148 listings</strong> found near you</p>
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <span style="font-size:.82rem;color:var(--slate-light);">Sort by:</span>
+            <select class="sort-select">
+              <option>Best Match</option>
+              <option>Top Rated</option>
+              <option>Newest First</option>
+              <option>Distance</option>
+              <option>Price: Low to High</option>
+            </select>
+            <button style="background:none;border:1.5px solid var(--border);border-radius:6px;padding:.35rem .6rem;cursor:pointer;color:var(--slate-mid);font-size:.82rem;" title="Map View">
+              <i class="bi bi-map"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Active Filter Pills -->
+        <div class="d-flex gap-2 flex-wrap mb-3">
+          <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .75rem;border-radius:99px;display:flex;align-items:center;gap:.4rem;">
+            Plant-Based Dining <i class="bi bi-x" style="cursor:pointer;"></i>
+          </span>
+          <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .75rem;border-radius:99px;display:flex;align-items:center;gap:.4rem;">
+            Top Rated <i class="bi bi-x" style="cursor:pointer;"></i>
+          </span>
+          <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .75rem;border-radius:99px;display:flex;align-items:center;gap:.4rem;">
+            Rating 4.0+ <i class="bi bi-x" style="cursor:pointer;"></i>
+          </span>
+        </div>
+
+        <!-- Results Stack -->
+        <div class="d-flex flex-column gap-3">
+
+          <!-- Result 1 -->
+          <div class="h-listing-card">
+            <div class="h-listing-img">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="The Green Bowl" loading="lazy" />
+              <span class="h-listing-badge">Top Rated</span>
+            </div>
+            <div class="h-listing-body">
+              <div class="h-listing-meta">
+                <span class="tag"><i class="bi bi-leaf me-1"></i>Plant-Based</span>
+                <span style="font-size:.72rem;color:var(--slate-light);">$$</span>
+              </div>
+              <h3 class="h-listing-title">The Green Bowl</h3>
+              <div class="h-listing-location"><i class="bi bi-geo-alt-fill"></i> 842 Oak St, Portland, OR · 0.8 mi away</div>
+              <div class="d-flex align-items-center mb-2">
+                <span class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+                <span class="rating-count">4.8 (312)</span>
+              </div>
+              <p class="h-listing-desc">Award-winning plant-based bowls crafted with locally sourced ingredients. A zero-waste kitchen serving the Portland community since 2016.</p>
+              <div class="h-listing-footer">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="open-badge"><i class="bi bi-circle-fill me-1" style="font-size:.5rem;"></i>Open Now</span>
+                  <span style="font-size:.75rem;color:var(--slate-light);">Closes at 9 PM</span>
+                </div>
+                <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result 2 -->
+          <div class="h-listing-card">
+            <div class="h-listing-img">
+              <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&q=80" alt="Roots & Remedy" loading="lazy" />
+              <span class="h-listing-badge">New</span>
+            </div>
+            <div class="h-listing-body">
+              <div class="h-listing-meta">
+                <span class="tag"><i class="bi bi-cup-hot me-1"></i>Wellness Café</span>
+                <span style="font-size:.72rem;color:var(--slate-light);">$$</span>
+              </div>
+              <h3 class="h-listing-title">Roots & Remedy</h3>
+              <div class="h-listing-location"><i class="bi bi-geo-alt-fill"></i> 215 South Congress, Austin, TX · 2.1 mi away</div>
+              <div class="d-flex align-items-center mb-2">
+                <span class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+                <span class="rating-count">5.0 (87)</span>
+              </div>
+              <p class="h-listing-desc">Holistic wellness café blending herbal tonics, adaptogen lattes, and whole-food snacks in a serene, plant-filled space.</p>
+              <div class="h-listing-footer">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="open-badge"><i class="bi bi-circle-fill me-1" style="font-size:.5rem;"></i>Open Now</span>
+                  <span style="font-size:.75rem;color:var(--slate-light);">Closes at 8 PM</span>
+                </div>
+                <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result 3 -->
+          <div class="h-listing-card">
+            <div class="h-listing-img">
+              <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=500&q=80" alt="Harvest & Co." loading="lazy" />
+            </div>
+            <div class="h-listing-body">
+              <div class="h-listing-meta">
+                <span class="tag"><i class="bi bi-egg-fried me-1"></i>Farm-to-Table</span>
+                <span style="font-size:.72rem;color:var(--slate-light);">$$$</span>
+              </div>
+              <h3 class="h-listing-title">Harvest & Co.</h3>
+              <div class="h-listing-location"><i class="bi bi-geo-alt-fill"></i> 1120 Market St, Denver, CO · 3.4 mi away</div>
+              <div class="d-flex align-items-center mb-2">
+                <span class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></span>
+                <span class="rating-count">4.4 (228)</span>
+              </div>
+              <p class="h-listing-desc">Rotating seasonal menus sourced exclusively from 12 local farms within 50 miles. Famous for their weekend brunch and natural wine list.</p>
+              <div class="h-listing-footer">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="closed-badge"><i class="bi bi-circle-fill me-1" style="font-size:.5rem;"></i>Closed</span>
+                  <span style="font-size:.75rem;color:var(--slate-light);">Opens tomorrow 9 AM</span>
+                </div>
+                <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result 4 -->
+          <div class="h-listing-card">
+            <div class="h-listing-img">
+              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&q=80" alt="Pure & Wild Market" loading="lazy" />
+            </div>
+            <div class="h-listing-body">
+              <div class="h-listing-meta">
+                <span class="tag"><i class="bi bi-basket me-1"></i>Organic Market</span>
+                <span style="font-size:.72rem;color:var(--slate-light);">$$</span>
+              </div>
+              <h3 class="h-listing-title">Pure & Wild Market</h3>
+              <div class="h-listing-location"><i class="bi bi-geo-alt-fill"></i> 330 Vine Ave, San Francisco, CA · 1.2 mi away</div>
+              <div class="d-flex align-items-center mb-2">
+                <span class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+                <span class="rating-count">4.6 (411)</span>
+              </div>
+              <p class="h-listing-desc">A community-beloved grocer stocking 100% certified organic produce, bulk goods, and small-batch pantry items from local producers.</p>
+              <div class="h-listing-footer">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="open-badge"><i class="bi bi-circle-fill me-1" style="font-size:.5rem;"></i>Open Now</span>
+                  <span style="font-size:.75rem;color:var(--slate-light);">Closes at 10 PM</span>
+                </div>
+                <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result 5 -->
+          <div class="h-listing-card">
+            <div class="h-listing-img">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=500&q=80" alt="Soleil Wellness Spa" loading="lazy" />
+            </div>
+            <div class="h-listing-body">
+              <div class="h-listing-meta">
+                <span class="tag"><i class="bi bi-heart-pulse me-1"></i>Wellness & Spa</span>
+                <span style="font-size:.72rem;color:var(--slate-light);">$$$$</span>
+              </div>
+              <h3 class="h-listing-title">Soleil Wellness Spa</h3>
+              <div class="h-listing-location"><i class="bi bi-geo-alt-fill"></i> 77 Red Rock Rd, Sedona, AZ · 5.9 mi away</div>
+              <div class="d-flex align-items-center mb-2">
+                <span class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+                <span class="rating-count">4.7 (194)</span>
+              </div>
+              <p class="h-listing-desc">Desert-inspired spa using 100% organic, cruelty-free products. Signature vortex healing sessions and botanical plant-medicine facials.</p>
+              <div class="h-listing-footer">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="open-badge"><i class="bi bi-circle-fill me-1" style="font-size:.5rem;"></i>Open Now</span>
+                  <span style="font-size:.75rem;color:var(--slate-light);">Closes at 7 PM</span>
+                </div>
+                <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result 6 -->
+          <div class="h-listing-card">
+            <div class="h-listing-img">
+              <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500&q=80" alt="Terra Yoga Studio" loading="lazy" />
+            </div>
+            <div class="h-listing-body">
+              <div class="h-listing-meta">
+                <span class="tag"><i class="bi bi-person-arms-up me-1"></i>Eco Activity</span>
+                <span style="font-size:.72rem;color:var(--slate-light);">$</span>
+              </div>
+              <h3 class="h-listing-title">Terra Yoga & Movement</h3>
+              <div class="h-listing-location"><i class="bi bi-geo-alt-fill"></i> 54 Elm Blvd, Brooklyn, NY · 0.4 mi away</div>
+              <div class="d-flex align-items-center mb-2">
+                <span class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+                <span class="rating-count">4.9 (530)</span>
+              </div>
+              <p class="h-listing-desc">Solar-powered yoga studio with cork floors, non-toxic paints, and a buy-one-give-one class model supporting community members in need.</p>
+              <div class="h-listing-footer">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="closed-badge"><i class="bi bi-circle-fill me-1" style="font-size:.5rem;"></i>Closed</span>
+                  <span style="font-size:.75rem;color:var(--slate-light);">Opens at 6 AM</span>
+                </div>
+                <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /results stack -->
+
+        <!-- Pagination -->
+        <div class="pagination-custom">
+          <button class="page-btn"><i class="bi bi-chevron-left"></i></button>
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <span class="page-btn" style="cursor:default;border-color:transparent;background:transparent;">…</span>
+          <button class="page-btn">12</button>
+          <button class="page-btn"><i class="bi bi-chevron-right"></i></button>
+        </div>
+
+      </div><!-- /results col -->
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     FOOTER (identical)
+     ============================================= -->
+<footer class="footer-main">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">Green<span>Spot</span></div>
+        <p class="footer-desc">GreenSpot is the world's most trusted directory for eco-friendly, plant-based, and sustainable businesses. Helping conscious consumers find better options since 2018.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="explore.html">Browse Listings</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="detail.html">Listing Detail</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <p class="footer-heading">Community</p>
+        <ul class="footer-links">
+          <li><a href="#">Add a Listing</a></li>
+          <li><a href="#">Write a Review</a></li>
+          <li><a href="#">Sustainability Badge</a></li>
+          <li><a href="#">GreenSpot Forum</a></li>
+          <li><a href="#">Advertise</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <p class="footer-heading">Stay in the loop</p>
+        <p style="font-size:.84rem;color:rgba(255,255,255,.45);margin-bottom:.75rem;">Get weekly curated picks, eco tips, and new listings delivered to your inbox.</p>
+        <div class="newsletter-input-group">
+          <input type="email" placeholder="your@email.com" />
+          <button type="button">Subscribe</button>
+        </div>
+        <p style="font-size:.75rem;color:rgba(255,255,255,.25);margin-top:.6rem;">No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2025 GreenSpot, Inc. All rights reserved.</span>
+      <div class="d-flex gap-3 flex-wrap">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Interactive price tag toggling
+  document.querySelectorAll('.price-tag').forEach(tag => {
+    tag.addEventListener('click', () => tag.classList.toggle('active'));
+  });
+</script>
+</body>
+</html>

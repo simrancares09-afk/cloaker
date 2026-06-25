@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Whey Isolate Pro — APEX Nutrition</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="apex-styles.css" />
+</head>
+<body>
+
+<!-- ══════════════════ NAVBAR ══════════════════ -->
+<nav class="navbar navbar-expand-lg apex-nav">
+  <div class="container">
+    <a class="navbar-brand" href="home.html">APEX<span>.</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#apexNav">
+      <i class="fas fa-bars text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="apexNav">
+      <ul class="navbar-nav me-auto ms-3">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="catalog.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Goal Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <input class="nav-search" type="text" placeholder="Search products…" />
+        <button class="nav-icon-btn"><i class="far fa-user"></i></button>
+        <button class="nav-icon-btn" style="position:relative">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-badge">2</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════ PAGE HEADER ══════════════════ -->
+<div class="page-header-banner" style="padding:1.75rem 0">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="home.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="catalog.html">Shop</a></li>
+        <li class="breadcrumb-item active">Premium Whey Isolate Pro</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════════════ PRODUCT DETAIL ══════════════════ -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- ── LEFT: IMAGE GALLERY ───────────── -->
+      <div class="col-lg-6">
+        <img
+          id="mainImg"
+          src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=800&q=85"
+          alt="Premium Whey Isolate Pro"
+          class="detail-main-img"
+        />
+        <div class="detail-thumbnail-row mt-3">
+          <img
+            src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=200&q=80"
+            class="detail-thumb active"
+            alt="View 1"
+            onclick="switchImg(this, 'https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=800&q=85')"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=200&q=80"
+            class="detail-thumb"
+            alt="View 2"
+            onclick="switchImg(this, 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=85')"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=200&q=80"
+            class="detail-thumb"
+            alt="View 3"
+            onclick="switchImg(this, 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=800&q=85')"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=200&q=80"
+            class="detail-thumb"
+            alt="View 4"
+            onclick="switchImg(this, 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=85')"
+          />
+        </div>
+        <!-- Trust badges below image -->
+        <div class="mt-4 d-flex flex-wrap gap-3">
+          <div class="d-flex align-items-center gap-2" style="font-size:.78rem; color:var(--gray-500)">
+            <i class="fas fa-shield-alt" style="color:var(--mint)"></i> Third-Party Tested
+          </div>
+          <div class="d-flex align-items-center gap-2" style="font-size:.78rem; color:var(--gray-500)">
+            <i class="fas fa-recycle" style="color:var(--mint)"></i> Recyclable Packaging
+          </div>
+          <div class="d-flex align-items-center gap-2" style="font-size:.78rem; color:var(--gray-500)">
+            <i class="fas fa-undo" style="color:var(--mint)"></i> 30-Day Returns
+          </div>
+        </div>
+      </div>
+
+      <!-- ── RIGHT: PRODUCT INFO ────────────── -->
+      <div class="col-lg-6">
+        <div class="detail-badge-row">
+          <span class="detail-badge detail-badge-science"><i class="fas fa-flask me-1"></i>Science-Backed</span>
+          <span class="detail-badge detail-badge-vegan"><i class="fas fa-leaf me-1"></i>Keto-Friendly</span>
+          <span class="detail-badge detail-badge-keto"><i class="fas fa-dumbbell me-1"></i>NSF Certified</span>
+        </div>
+
+        <h1 style="font-size:clamp(1.5rem,3.5vw,2.1rem); font-weight:900; color:var(--midnight); line-height:1.2; margin-bottom:.5rem">
+          Premium Whey Isolate Pro — 2kg
+        </h1>
+
+        <!-- Stars -->
+        <div class="d-flex align-items-center gap-2 mb-1">
+          <div class="stars d-flex">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <span style="font-size:.83rem; color:var(--gray-500)">4.9 — <a href="#reviews" style="color:var(--mint)">1,482 verified reviews</a></span>
+        </div>
+        <p style="font-size:.78rem; color:var(--gray-500)">SKU: APX-WPI-2KG-VAN &nbsp;|&nbsp; In Stock: <span style="color:var(--mint); font-weight:600">Ready to ship</span></p>
+
+        <!-- Price Block -->
+        <div class="detail-price-block">
+          <div class="d-flex align-items-baseline gap-2">
+            <span class="detail-price">$54.99</span>
+            <span class="detail-price-old">$64.99</span>
+            <span style="background:#FEE2E2; color:#B91C1C; font-size:.7rem; font-weight:700; padding:.25rem .55rem; border-radius:30px; font-family:'Montserrat',sans-serif">SAVE 15%</span>
+          </div>
+          <p style="font-size:.78rem; color:var(--gray-500); margin:.4rem 0 0">or from <strong style="color:var(--midnight)">$46.74/mo</strong> with Subscribe &amp; Save</p>
+
+          <!-- Subscribe toggle -->
+          <div class="subscribe-toggle mt-3">
+            <input type="checkbox" class="form-check-input" id="subToggle" style="accent-color:var(--mint)" />
+            <label for="subToggle" class="subscribe-toggle-text">
+              <strong>Subscribe &amp; Save 15%</strong> — Deliver every 30 days. Cancel anytime.
+            </label>
+          </div>
+        </div>
+
+        <!-- Short Description -->
+        <p style="font-size:.9rem; color:var(--gray-700); line-height:1.72; margin-bottom:1.25rem">
+          Our flagship isolate delivers <strong>27g of pure whey protein</strong> per serving with less than 1g of fat and sugar. Cold-processed to preserve bioactive fractions, fully transparent label — every ingredient, every dose, listed clearly.
+        </p>
+
+        <!-- Flavour Select -->
+        <div class="mb-3">
+          <label style="font-family:'Montserrat',sans-serif; font-size:.72rem; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:var(--midnight); display:block; margin-bottom:.5rem">Flavour</label>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn-apex btn-apex-dark" style="font-size:.72rem; padding:.42rem .9rem; border-radius:6px">Vanilla Dream</button>
+            <button class="btn-apex" style="font-size:.72rem; padding:.42rem .9rem; border-radius:6px; border:1.5px solid var(--gray-300); background:none; color:var(--slate)">Chocolate Fudge</button>
+            <button class="btn-apex" style="font-size:.72rem; padding:.42rem .9rem; border-radius:6px; border:1.5px solid var(--gray-300); background:none; color:var(--slate)">Strawberry Bliss</button>
+            <button class="btn-apex" style="font-size:.72rem; padding:.42rem .9rem; border-radius:6px; border:1.5px solid var(--gray-300); background:none; color:var(--slate)">Unflavoured</button>
+          </div>
+        </div>
+
+        <!-- Quantity + Add to Cart -->
+        <div class="d-flex gap-3 align-items-center flex-wrap mt-3">
+          <div class="qty-selector">
+            <button class="qty-btn" onclick="adjustQty(-1)">−</button>
+            <span class="qty-val" id="qtyVal">1</span>
+            <button class="qty-btn" onclick="adjustQty(1)">+</button>
+          </div>
+          <button class="btn-apex btn-apex-primary flex-grow-1" style="justify-content:center; padding:.85rem 1.5rem">
+            <i class="fas fa-cart-plus me-1"></i> Add to Cart — $54.99
+          </button>
+        </div>
+
+        <button class="btn-apex w-100 mt-2" style="justify-content:center; border:1.5px solid var(--gray-300); color:var(--slate); background:none; font-size:.8rem">
+          <i class="far fa-heart me-1"></i> Add to Wishlist
+        </button>
+
+        <!-- Delivery note -->
+        <div class="d-flex align-items-center gap-2 mt-3 p-3" style="background:var(--off-white); border-radius:var(--radius-sm); border:1px solid var(--gray-100)">
+          <i class="fas fa-truck" style="color:var(--mint)"></i>
+          <span style="font-size:.8rem; color:var(--gray-700)"><strong>Free shipping</strong> on orders over $50 · Estimated delivery in 2–4 business days</span>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ══════════════════ TABS ══════════════════ -->
+<section class="pb-5" id="reviews">
+  <div class="container">
+    <ul class="nav apex-tabs" id="productTabs">
+      <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#desc">Description &amp; Benefits</button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#facts">Supplement Facts</button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#reviewsTab">Verified Reviews</button>
+      </li>
+    </ul>
+
+    <div class="tab-content tab-content-section">
+
+      <!-- ── Tab 1: Description ── -->
+      <div class="tab-pane fade show active" id="desc">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-7">
+            <h3 style="font-size:1.3rem; margin-bottom:1rem">Why APEX Whey Isolate?</h3>
+            <p style="font-size:.9rem; color:var(--gray-700); line-height:1.75; margin-bottom:1.25rem">
+              Most protein powders are formulated to look good on a label. Ours is formulated to work. Every batch uses cold-filtered cross-flow microfiltration to preserve the natural protein fractions — lactoferrin, immunoglobulins, and beta-lactoglobulin — that heat processing destroys.
+            </p>
+            <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.75rem">
+              <li style="display:flex; align-items:flex-start; gap:.75rem; font-size:.88rem; color:var(--gray-700)">
+                <i class="fas fa-check-circle mt-1" style="color:var(--mint); flex-shrink:0"></i>
+                <span><strong>27g protein per serving</strong> with a complete amino acid profile including 6.5g BCAAs.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:.75rem; font-size:.88rem; color:var(--gray-700)">
+                <i class="fas fa-check-circle mt-1" style="color:var(--mint); flex-shrink:0"></i>
+                <span><strong>Under 130 calories</strong> — ideal for lean muscle building and body recomposition phases.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:.75rem; font-size:.88rem; color:var(--gray-700)">
+                <i class="fas fa-check-circle mt-1" style="color:var(--mint); flex-shrink:0"></i>
+                <span><strong>Naturally sweetened</strong> with stevia extract — no aspartame, no sucralose, no artificial flavours.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:.75rem; font-size:.88rem; color:var(--gray-700)">
+                <i class="fas fa-check-circle mt-1" style="color:var(--mint); flex-shrink:0"></i>
+                <span><strong>Dissolves instantly</strong> with a single shake — no clumping, no gritty texture.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:.75rem; font-size:.88rem; color:var(--gray-700)">
+                <i class="fas fa-check-circle mt-1" style="color:var(--mint); flex-shrink:0"></i>
+                <span><strong>NSF Certified for Sport</strong> — tested for banned substances. Safe for competitive athletes.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:.75rem; font-size:.88rem; color:var(--gray-700)">
+                <i class="fas fa-check-circle mt-1" style="color:var(--mint); flex-shrink:0"></i>
+                <span><strong>Transparent label</strong> — no proprietary blends. You know exactly what you're taking and why.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-5">
+            <div style="background:var(--off-white); border-radius:var(--radius-md); padding:1.5rem; border:1px solid var(--gray-100)">
+              <p style="font-family:'Montserrat',sans-serif; font-size:.7rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--gray-500); margin-bottom:1rem">Per Serving Snapshot</p>
+              <div style="display:flex; flex-direction:column; gap:.6rem">
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:.5rem 0; border-bottom:1px solid var(--gray-100)">
+                  <span style="font-size:.85rem; color:var(--gray-700)">Protein</span>
+                  <span style="font-family:'Montserrat',sans-serif; font-weight:800; color:var(--midnight)">27g</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:.5rem 0; border-bottom:1px solid var(--gray-100)">
+                  <span style="font-size:.85rem; color:var(--gray-700)">Calories</span>
+                  <span style="font-family:'Montserrat',sans-serif; font-weight:800; color:var(--midnight)">128 kcal</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:.5rem 0; border-bottom:1px solid var(--gray-100)">
+                  <span style="font-size:.85rem; color:var(--gray-700)">Carbohydrates</span>
+                  <span style="font-family:'Montserrat',sans-serif; font-weight:800; color:var(--midnight)">3g</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:.5rem 0; border-bottom:1px solid var(--gray-100)">
+                  <span style="font-size:.85rem; color:var(--gray-700)">Fat</span>
+                  <span style="font-family:'Montserrat',sans-serif; font-weight:800; color:var(--midnight)">&lt;1g</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:.5rem 0">
+                  <span style="font-size:.85rem; color:var(--gray-700)">Sugar</span>
+                  <span style="font-family:'Montserrat',sans-serif; font-weight:800; color:var(--midnight)">&lt;1g</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Tab 2: Supplement Facts ── -->
+      <div class="tab-pane fade" id="facts">
+        <div class="row">
+          <div class="col-lg-6">
+            <table class="table table-bordered nutrition-table">
+              <thead>
+                <tr class="nutrition-header-row">
+                  <th colspan="3" style="font-family:'Montserrat',sans-serif; font-size:1.1rem; font-weight:900">Supplement Facts</th>
+                </tr>
+                <tr style="background:#1E293B; color:#fff">
+                  <td colspan="3" style="font-size:.75rem">Serving Size: 1 Scoop (35g) &nbsp;|&nbsp; Servings Per Container: 57</td>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="background:var(--midnight); color:white">
+                  <td colspan="2" style="font-weight:700; font-size:.8rem">Amount Per Serving</td>
+                  <td style="font-weight:700; font-size:.75rem; text-align:right">% Daily Value*</td>
+                </tr>
+                <tr><td style="font-weight:700; font-size:.82rem">Calories</td><td>128</td><td></td></tr>
+                <tr><td style="font-weight:700; font-size:.82rem">Total Fat</td><td>0.8g</td><td>1%</td></tr>
+                <tr><td style="padding-left:1.25rem; font-size:.8rem">Saturated Fat</td><td>0.3g</td><td>2%</td></tr>
+                <tr><td style="font-weight:700; font-size:.82rem">Total Carbohydrate</td><td>3g</td><td>1%</td></tr>
+                <tr><td style="padding-left:1.25rem; font-size:.8rem">Dietary Fiber</td><td>0g</td><td>0%</td></tr>
+                <tr><td style="padding-left:1.25rem; font-size:.8rem">Total Sugars</td><td>&lt;1g</td><td></td></tr>
+                <tr style="background:var(--midnight); color:white">
+                  <td style="font-weight:700; font-size:.82rem">Protein</td><td>27g</td><td>54%</td>
+                </tr>
+                <tr><td style="font-size:.8rem">Sodium</td><td>135mg</td><td>6%</td></tr>
+                <tr><td style="font-size:.8rem">Potassium</td><td>210mg</td><td>4%</td></tr>
+                <tr><td colspan="3" style="font-size:.75rem; color:var(--gray-500)"><strong>Amino Acid Profile (per serving):</strong><br/>L-Leucine 2.8g &nbsp;|&nbsp; L-Isoleucine 1.5g &nbsp;|&nbsp; L-Valine 1.5g &nbsp;|&nbsp; L-Glutamine 4.2g &nbsp;|&nbsp; L-Lysine 2.4g</td></tr>
+                <tr><td colspan="3" style="font-size:.7rem; color:var(--gray-500)">* Percent Daily Values are based on a 2,000 calorie diet.</td></tr>
+              </tbody>
+            </table>
+            <p style="font-size:.75rem; color:var(--gray-500); margin-top:.75rem"><strong>Ingredients:</strong> Whey Protein Isolate (Milk), Cocoa Powder, Natural Flavours, Sunflower Lecithin, Stevia Leaf Extract.</p>
+            <p style="font-size:.75rem; color:var(--gray-500)"><strong>Allergen Warning:</strong> Contains milk. Manufactured in a facility that processes soy, egg, wheat, and tree nuts.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Tab 3: Reviews ── -->
+      <div class="tab-pane fade" id="reviewsTab">
+        <div class="row g-3 mb-4">
+          <div class="col-auto">
+            <div style="text-align:center; padding:1.5rem 2rem; background:var(--midnight); border-radius:var(--radius-md); min-width:140px">
+              <div style="font-family:'Montserrat',sans-serif; font-size:3.5rem; font-weight:900; color:var(--white); line-height:1">4.9</div>
+              <div class="stars d-flex justify-content-center mt-1"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <div style="font-size:.72rem; color:rgba(255,255,255,.5); margin-top:.4rem">1,482 reviews</div>
+            </div>
+          </div>
+          <div class="col">
+            <div style="display:flex; flex-direction:column; gap:.4rem; padding:.75rem 0">
+              <div class="d-flex align-items-center gap-2"><span style="font-size:.75rem; width:20px; text-align:right; color:var(--gray-500)">5★</span><div style="flex:1; height:8px; background:var(--gray-100); border-radius:4px; overflow:hidden"><div style="width:82%; height:100%; background:var(--mint); border-radius:4px"></div></div><span style="font-size:.75rem; color:var(--gray-500); width:32px">82%</span></div>
+              <div class="d-flex align-items-center gap-2"><span style="font-size:.75rem; width:20px; text-align:right; color:var(--gray-500)">4★</span><div style="flex:1; height:8px; background:var(--gray-100); border-radius:4px; overflow:hidden"><div style="width:13%; height:100%; background:var(--mint); border-radius:4px"></div></div><span style="font-size:.75rem; color:var(--gray-500); width:32px">13%</span></div>
+              <div class="d-flex align-items-center gap-2"><span style="font-size:.75rem; width:20px; text-align:right; color:var(--gray-500)">3★</span><div style="flex:1; height:8px; background:var(--gray-100); border-radius:4px; overflow:hidden"><div style="width:3%; height:100%; background:var(--mint); border-radius:4px"></div></div><span style="font-size:.75rem; color:var(--gray-500); width:32px">3%</span></div>
+              <div class="d-flex align-items-center gap-2"><span style="font-size:.75rem; width:20px; text-align:right; color:var(--gray-500)">2★</span><div style="flex:1; height:8px; background:var(--gray-100); border-radius:4px; overflow:hidden"><div style="width:1%; height:100%; background:var(--mint); border-radius:4px"></div></div><span style="font-size:.75rem; color:var(--gray-500); width:32px">1%</span></div>
+              <div class="d-flex align-items-center gap-2"><span style="font-size:.75rem; width:20px; text-align:right; color:var(--gray-500)">1★</span><div style="flex:1; height:8px; background:var(--gray-100); border-radius:4px; overflow:hidden"><div style="width:1%; height:100%; background:var(--mint); border-radius:4px"></div></div><span style="font-size:.75rem; color:var(--gray-500); width:32px">1%</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Review 1 -->
+          <div class="col-lg-4">
+            <div class="review-card">
+              <div class="d-flex align-items-center gap-3 mb-1">
+                <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?w=80&h=80&fit=crop&q=80" class="reviewer-avatar" alt="Marcus T." />
+                <div>
+                  <p style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:.88rem; margin:0">Marcus T.</p>
+                  <span class="verified-badge"><i class="fas fa-check me-1"></i>Verified Purchase</span>
+                </div>
+              </div>
+              <div class="stars d-flex mb-1"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p style="font-family:'Montserrat',sans-serif; font-size:.88rem; font-weight:700; margin-bottom:.4rem">Finally a protein that doesn't bloat me</p>
+              <p style="font-size:.82rem; color:var(--gray-700); line-height:1.65; margin:0">Switched from a cheaper brand after months of digestive issues. Within a week on APEX Isolate, no more discomfort. The Vanilla Dream flavour actually tastes like real vanilla, not chemical sweetener.</p>
+              <p style="font-size:.72rem; color:var(--gray-500); margin-top:.75rem">June 12, 2026</p>
+            </div>
+          </div>
+          <!-- Review 2 -->
+          <div class="col-lg-4">
+            <div class="review-card">
+              <div class="d-flex align-items-center gap-3 mb-1">
+                <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=80&h=80&fit=crop&q=80" class="reviewer-avatar" alt="Priya S." />
+                <div>
+                  <p style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:.88rem; margin:0">Priya S.</p>
+                  <span class="verified-badge"><i class="fas fa-check me-1"></i>Verified Purchase</span>
+                </div>
+              </div>
+              <div class="stars d-flex mb-1"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p style="font-family:'Montserrat',sans-serif; font-size:.88rem; font-weight:700; margin-bottom:.4rem">Subscribed since day one — won't ever stop</p>
+              <p style="font-size:.82rem; color:var(--gray-700); line-height:1.65; margin:0">I've been using this for 8 months as part of my marathon training. My recovery times have genuinely improved and I appreciate that I can verify every ingredient online. Trust is everything with supplements.</p>
+              <p style="font-size:.72rem; color:var(--gray-500); margin-top:.75rem">May 28, 2026</p>
+            </div>
+          </div>
+          <!-- Review 3 -->
+          <div class="col-lg-4">
+            <div class="review-card">
+              <div class="d-flex align-items-center gap-3 mb-1">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&q=80" class="reviewer-avatar" alt="James K." />
+                <div>
+                  <p style="font-family:'Montserrat',sans-serif; font-weight:700; font-size:.88rem; margin:0">James K.</p>
+                  <span class="verified-badge"><i class="fas fa-check me-1"></i>Verified Purchase</span>
+                </div>
+              </div>
+              <div class="stars d-flex mb-1"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+              <p style="font-family:'Montserrat',sans-serif; font-size:.88rem; font-weight:700; margin-bottom:.4rem">Solid product, shipping was slightly slow</p>
+              <p style="font-size:.82rem; color:var(--gray-700); line-height:1.65; margin:0">The protein itself is excellent — mixes cleanly, tastes good, no issues with energy or sleep. Docking one star only because my last delivery took 6 days. Product quality is genuinely top tier though.</p>
+              <p style="font-size:.72rem; color:var(--gray-500); margin-top:.75rem">April 3, 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <button class="btn-apex btn-apex-dark" style="margin:0 auto">Load More Reviews</button>
+        </div>
+      </div>
+
+    </div><!-- /tab-content -->
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="apex-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <span class="footer-logo">APEX<span>.</span></span>
+        <p class="footer-tagline">Formulated with precision. Backed by science. Designed for those who refuse to settle.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Shop</p>
+        <ul class="footer-links">
+          <li><a href="catalog.html">All Products</a></li>
+          <li><a href="#">Protein</a></li>
+          <li><a href="#">Vitamins</a></li>
+          <li><a href="#">Pre-Workout</a></li>
+          <li><a href="#">Bundles</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Support</p>
+        <ul class="footer-links">
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <p class="footer-heading">Join the Wellness Club</p>
+        <p style="font-size:.82rem; color:rgba(255,255,255,.45); margin-bottom:.75rem">Get 10% off your first order, plus weekly science-backed tips.</p>
+        <div class="newsletter-form">
+          <input class="newsletter-input" type="email" placeholder="your@email.com" />
+          <button class="newsletter-btn">Join</button>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider" />
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 footer-bottom">
+      <p class="mb-0">© 2026 APEX Nutrition. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#" style="color:rgba(255,255,255,.3); font-size:.73rem">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,.3); font-size:.73rem">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  function switchImg(el, src) {
+    document.getElementById('mainImg').src = src;
+    document.querySelectorAll('.detail-thumb').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+  }
+  function adjustQty(delta) {
+    const el = document.getElementById('qtyVal');
+    const val = Math.max(1, parseInt(el.textContent) + delta);
+    el.textContent = val;
+  }
+</script>
+</body>
+</html>

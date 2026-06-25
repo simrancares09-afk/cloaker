@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Green Bowl – GreenSpot</title>
+  <meta name="description" content="Award-winning plant-based restaurant in Portland, OR. Zero-waste kitchen with locally sourced ingredients." />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =============================================
+     NAVBAR (identical)
+     ============================================= -->
+<nav class="navbar navbar-expand-lg navbar-main">
+  <div class="container">
+    <a class="navbar-brand me-4" href="index.html">
+      <div class="brand-logo">
+        <i class="bi bi-geo-alt-fill" style="color:var(--green);font-size:1.2rem;"></i>
+        Green<span>Spot</span><span class="brand-dot"></span>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav me-auto gap-1">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="explore.html">Explore</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link nav-link-custom dropdown-toggle" href="#" data-bs-toggle="dropdown">Browse Categories</a>
+          <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg" style="border-radius:10px;min-width:220px;">
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-leaf me-2" style="color:var(--green);"></i>Plant-Based Dining</a></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-basket me-2" style="color:var(--green);"></i>Organic Markets</a></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-heart-pulse me-2" style="color:var(--green);"></i>Wellness & Spa</a></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-bicycle me-2" style="color:var(--green);"></i>Eco Activities</a></li>
+            <li><hr class="dropdown-divider opacity-25"></li>
+            <li><a class="dropdown-item py-2" href="#"><i class="bi bi-grid me-2"></i>All Categories</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">About</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <a class="nav-link-custom" href="explore.html" style="font-size:.85rem;display:flex;align-items:center;gap:.35rem;">
+          <i class="bi bi-search"></i> Search
+        </a>
+        <a class="btn-add-listing" href="#">
+          <i class="bi bi-plus-lg me-1"></i> Add a Listing
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- =============================================
+     DETAIL HERO
+     ============================================= -->
+<div class="detail-hero">
+  <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1800&q=80" alt="The Green Bowl" />
+  <div class="detail-hero-overlay"></div>
+  <div class="detail-hero-content">
+    <div class="container">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-2">
+          <li class="breadcrumb-item"><a href="index.html" style="color:rgba(255,255,255,.55);">Home</a></li>
+          <li class="breadcrumb-item"><a href="explore.html" style="color:rgba(255,255,255,.55);">Explore</a></li>
+          <li class="breadcrumb-item active">The Green Bowl</li>
+        </ol>
+      </nav>
+
+      <!-- Category tags -->
+      <div class="d-flex flex-wrap gap-2 mb-3">
+        <span class="detail-cat-tag"><i class="bi bi-leaf"></i> Plant-Based Dining</span>
+        <span class="detail-cat-tag"><i class="bi bi-recycle"></i> Zero Waste</span>
+        <span class="detail-cat-tag"><i class="bi bi-award"></i> Editor's Pick</span>
+      </div>
+
+      <!-- Title & Rating -->
+      <h1 class="detail-title">The Green Bowl</h1>
+      <div class="d-flex align-items-center flex-wrap gap-3">
+        <div class="d-flex align-items-center gap-2">
+          <div class="star-rating" style="font-size:1rem;">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+          </div>
+          <span style="color:var(--white);font-weight:700;font-size:1.05rem;">4.8</span>
+          <span style="color:rgba(255,255,255,.5);font-size:.85rem;">(312 reviews)</span>
+        </div>
+        <span style="width:1px;height:16px;background:rgba(255,255,255,.25);display:inline-block;"></span>
+        <span style="color:rgba(255,255,255,.65);font-size:.85rem;display:flex;align-items:center;gap:.35rem;">
+          <i class="bi bi-geo-alt-fill" style="color:var(--green);"></i> 842 Oak Street, Portland, OR 97201
+        </span>
+        <span class="open-badge">Open Now</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================
+     QUICK ACTION BAR
+     ============================================= -->
+<div style="background:var(--white);border-bottom:1px solid var(--border);padding:.75rem 0;">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+      <div class="d-flex gap-2 flex-wrap">
+        <button style="background:none;border:1.5px solid var(--border);border-radius:8px;padding:.4rem .9rem;font-size:.83rem;font-weight:600;color:var(--slate-mid);cursor:pointer;display:flex;align-items:center;gap:.4rem;">
+          <i class="bi bi-bookmark" style="color:var(--green);"></i> Save
+        </button>
+        <button style="background:none;border:1.5px solid var(--border);border-radius:8px;padding:.4rem .9rem;font-size:.83rem;font-weight:600;color:var(--slate-mid);cursor:pointer;display:flex;align-items:center;gap:.4rem;">
+          <i class="bi bi-share" style="color:var(--green);"></i> Share
+        </button>
+        <button style="background:none;border:1.5px solid var(--border);border-radius:8px;padding:.4rem .9rem;font-size:.83rem;font-weight:600;color:var(--slate-mid);cursor:pointer;display:flex;align-items:center;gap:.4rem;">
+          <i class="bi bi-pencil" style="color:var(--green);"></i> Write a Review
+        </button>
+      </div>
+      <div style="font-size:.82rem;color:var(--slate-light);">
+        <i class="bi bi-eye me-1"></i> 1,240 views this week
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================
+     MAIN BODY
+     ============================================= -->
+<section class="section-pad-sm" style="background:var(--bg);">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- ─── LEFT COLUMN ─── -->
+      <div class="col-lg-8">
+
+        <!-- About -->
+        <div class="content-card">
+          <h2 class="content-card-title"><i class="bi bi-info-circle"></i> About The Green Bowl</h2>
+          <p style="color:var(--slate-mid);font-size:.92rem;line-height:1.75;margin-bottom:1rem;">
+            The Green Bowl has been Portland's beloved plant-based dining destination since 2014. What started as a small counter-service café has grown into a full-service restaurant with a mission at its core: prove that sustainable eating can be extraordinary.
+          </p>
+          <p style="color:var(--slate-mid);font-size:.92rem;line-height:1.75;margin-bottom:1rem;">
+            Every ingredient is sourced from certified organic farms within a 100-mile radius. Our kitchen operates as a zero-waste facility — compostable packaging, reclaimed cooking oils donated to a local biodiesel co-op, and a worm composting system handling all food scraps.
+          </p>
+          <p style="color:var(--slate-mid);font-size:.92rem;line-height:1.75;margin:0;">
+            We believe food is medicine. Our rotating menu is designed by a registered dietitian and a plant-based chef to ensure every bowl delivers optimal nutrition without compromising on flavor. Come for the bowls, stay for the community.
+          </p>
+        </div>
+
+        <!-- Amenities & Features -->
+        <div class="content-card">
+          <h2 class="content-card-title"><i class="bi bi-check-circle"></i> Amenities & Features</h2>
+          <ul class="amenity-list">
+            <li><i class="bi bi-check-circle-fill"></i> 100% Plant-Based Menu</li>
+            <li><i class="bi bi-check-circle-fill"></i> Zero-Waste Kitchen</li>
+            <li><i class="bi bi-check-circle-fill"></i> Organic Certified Ingredients</li>
+            <li><i class="bi bi-check-circle-fill"></i> Gluten-Free Options Available</li>
+            <li><i class="bi bi-check-circle-fill"></i> Wheelchair Accessible</li>
+            <li><i class="bi bi-check-circle-fill"></i> Outdoor Patio Seating</li>
+            <li><i class="bi bi-check-circle-fill"></i> Family & Kids Friendly</li>
+            <li><i class="bi bi-check-circle-fill"></i> Dog-Friendly Patio</li>
+            <li><i class="bi bi-check-circle-fill"></i> Free WiFi</li>
+            <li><i class="bi bi-check-circle-fill"></i> Compostable Takeaway Packaging</li>
+            <li><i class="bi bi-check-circle-fill"></i> Locally Sourced Produce</li>
+            <li><i class="bi bi-check-circle-fill"></i> Accepts Reservations</li>
+            <li><i class="bi bi-check-circle-fill"></i> Natural Wine & Craft Beer</li>
+            <li><i class="bi bi-check-circle-fill"></i> Online Ordering Available</li>
+          </ul>
+        </div>
+
+        <!-- Photos -->
+        <div class="content-card">
+          <h2 class="content-card-title"><i class="bi bi-images"></i> Photos</h2>
+          <div class="row g-2">
+            <div class="col-8">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700&q=80" alt="Green Bowl dish" style="width:100%;height:220px;object-fit:cover;border-radius:10px;" loading="lazy" />
+            </div>
+            <div class="col-4 d-flex flex-column gap-2">
+              <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80" alt="Salad" style="width:100%;height:105px;object-fit:cover;border-radius:10px;" loading="lazy" />
+              <div style="position:relative;">
+                <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=400&q=80" alt="Interior" style="width:100%;height:105px;object-fit:cover;border-radius:10px;filter:brightness(.6);" loading="lazy" />
+                <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:.9rem;cursor:pointer;">
+                  +14 Photos
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reviews -->
+        <div class="content-card">
+          <div class="d-flex align-items-center justify-content-between mb-3 flex-wrap gap-2">
+            <h2 class="content-card-title mb-0"><i class="bi bi-chat-left-text"></i> Community Reviews</h2>
+            <button style="background:var(--green);color:white;border:none;padding:.45rem 1rem;border-radius:8px;font-size:.83rem;font-weight:600;cursor:pointer;">
+              <i class="bi bi-pencil-square me-1"></i>Write a Review
+            </button>
+          </div>
+
+          <!-- Rating Summary -->
+          <div style="background:var(--bg);border-radius:10px;padding:1.25rem;margin-bottom:1.5rem;">
+            <div class="row align-items-center g-3">
+              <div class="col-auto text-center">
+                <div style="font-size:3rem;font-weight:800;color:var(--slate);line-height:1;">4.8</div>
+                <div class="star-rating" style="font-size:.9rem;">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                </div>
+                <div style="font-size:.75rem;color:var(--slate-light);margin-top:.3rem;">312 reviews</div>
+              </div>
+              <div class="col">
+                <div class="d-flex flex-column gap-2">
+                  <div class="d-flex align-items-center gap-2">
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">5★</span>
+                    <div style="flex:1;background:var(--border);border-radius:99px;height:7px;overflow:hidden;">
+                      <div style="width:72%;height:100%;background:var(--amber);border-radius:99px;"></div>
+                    </div>
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">72%</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-2">
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">4★</span>
+                    <div style="flex:1;background:var(--border);border-radius:99px;height:7px;overflow:hidden;">
+                      <div style="width:20%;height:100%;background:var(--amber);border-radius:99px;"></div>
+                    </div>
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">20%</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-2">
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">3★</span>
+                    <div style="flex:1;background:var(--border);border-radius:99px;height:7px;overflow:hidden;">
+                      <div style="width:6%;height:100%;background:var(--amber);border-radius:99px;"></div>
+                    </div>
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">6%</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-2">
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">1-2★</span>
+                    <div style="flex:1;background:var(--border);border-radius:99px;height:7px;overflow:hidden;">
+                      <div style="width:2%;height:100%;background:var(--amber);border-radius:99px;"></div>
+                    </div>
+                    <span style="font-size:.75rem;color:var(--slate-light);min-width:30px;">2%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 1 -->
+          <div class="review-card">
+            <div class="d-flex gap-3">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah K." class="review-avatar" loading="lazy" />
+              <div style="flex:1;">
+                <div class="review-author">Sarah K.</div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="star-rating" style="font-size:.75rem;">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  </div>
+                  <span class="review-date">June 14, 2025</span>
+                </div>
+                <p class="review-text">Genuinely one of the best dining experiences I've had in Portland. The Rainbow Warrior Bowl was bursting with flavor and the staff were so warm and knowledgeable. I love that they break down the source of every ingredient on the menu card. The zero-waste packaging made guilt-free takeaway a real thing. Will be back every week!</p>
+                <div style="display:flex;gap:.75rem;margin-top:.75rem;">
+                  <button style="background:none;border:1px solid var(--border);border-radius:6px;padding:.25rem .65rem;font-size:.75rem;color:var(--slate-light);cursor:pointer;">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Helpful (42)
+                  </button>
+                  <button style="background:none;border:none;padding:.25rem;font-size:.75rem;color:var(--slate-light);cursor:pointer;">
+                    Reply
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="review-card">
+            <div class="d-flex gap-3">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Marcus T." class="review-avatar" loading="lazy" />
+              <div style="flex:1;">
+                <div class="review-author">Marcus T.</div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="star-rating" style="font-size:.75rem;">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                  </div>
+                  <span class="review-date">May 28, 2025</span>
+                </div>
+                <p class="review-text">Came here as a meat-eater dragged along by my partner — left as a convert. The Smoky Jackfruit Burrito is absolutely incredible. Even the house-made sauces are layered and complex. The outdoor patio is a gem in summer. Only minor note: it gets very busy on weekend afternoons, so book ahead. Four stars only because the wait was long despite a reservation.</p>
+                <div style="display:flex;gap:.75rem;margin-top:.75rem;">
+                  <button style="background:none;border:1px solid var(--border);border-radius:6px;padding:.25rem .65rem;font-size:.75rem;color:var(--slate-light);cursor:pointer;">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Helpful (29)
+                  </button>
+                  <button style="background:none;border:none;padding:.25rem;font-size:.75rem;color:var(--slate-light);cursor:pointer;">
+                    Reply
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="text-align:center;margin-top:1.5rem;">
+            <button style="background:none;border:1.5px solid var(--green);color:var(--green);border-radius:8px;padding:.55rem 1.5rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;">
+              Load More Reviews (310)
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /left col -->
+
+      <!-- ─── RIGHT SIDEBAR ─── -->
+      <div class="col-lg-4">
+        <div class="info-sidebar">
+
+          <!-- Map -->
+          <div class="info-card">
+            <img
+              src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=600&q=80"
+              alt="Map placeholder"
+              class="map-placeholder"
+            />
+            <div class="info-card-body">
+              <div class="info-item">
+                <i class="bi bi-geo-alt-fill"></i>
+                <div>
+                  <div class="info-label">Address</div>
+                  <div class="info-value">842 Oak Street, Portland, OR 97201, United States</div>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="bi bi-telephone-fill"></i>
+                <div>
+                  <div class="info-label">Phone</div>
+                  <div class="info-value"><a href="tel:+15032550124" style="color:var(--green);">+1 (503) 255-0124</a></div>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="bi bi-globe"></i>
+                <div>
+                  <div class="info-label">Website</div>
+                  <div class="info-value"><a href="#" style="color:var(--green);">thegreenbowlpdx.com</a></div>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="bi bi-currency-dollar"></i>
+                <div>
+                  <div class="info-label">Price Range</div>
+                  <div class="info-value">$$ · Avg. $14–$22 per person</div>
+                </div>
+              </div>
+              <a href="#" class="btn-website mt-3">
+                <i class="bi bi-box-arrow-up-right"></i> Visit Official Website
+              </a>
+              <a href="#" style="display:flex;align-items:center;justify-content:center;gap:.5rem;background:transparent;color:var(--green);font-weight:700;font-size:.88rem;padding:.65rem;border-radius:8px;border:1.5px solid var(--green);width:100%;cursor:pointer;text-decoration:none;margin-top:.6rem;transition:.2s;">
+                <i class="bi bi-map"></i> Get Directions
+              </a>
+            </div>
+          </div>
+
+          <!-- Hours -->
+          <div class="info-card">
+            <div class="info-card-body">
+              <div class="content-card-title" style="margin-bottom:.9rem;">
+                <i class="bi bi-clock" style="color:var(--green);"></i> Operating Hours
+              </div>
+              <table class="hours-table">
+                <tbody>
+                  <tr><td>Monday</td><td>11:00 AM – 9:00 PM</td></tr>
+                  <tr><td>Tuesday</td><td>11:00 AM – 9:00 PM</td></tr>
+                  <tr><td>Wednesday</td><td>11:00 AM – 9:00 PM</td></tr>
+                  <tr class="today"><td>Thursday ✦</td><td>11:00 AM – 9:00 PM</td></tr>
+                  <tr><td>Friday</td><td>11:00 AM – 10:00 PM</td></tr>
+                  <tr><td>Saturday</td><td>9:00 AM – 10:00 PM</td></tr>
+                  <tr><td>Sunday</td><td>9:00 AM – 8:00 PM</td></tr>
+                </tbody>
+              </table>
+              <div style="margin-top:1rem;padding:.65rem .85rem;background:var(--green-light);border-radius:8px;display:flex;align-items:center;gap:.5rem;">
+                <i class="bi bi-circle-fill" style="color:var(--green);font-size:.55rem;"></i>
+                <span style="font-size:.82rem;color:var(--green-dark);font-weight:600;">Open now · Closes at 9:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tags -->
+          <div class="info-card">
+            <div class="info-card-body">
+              <div class="content-card-title" style="margin-bottom:.9rem;">
+                <i class="bi bi-tags" style="color:var(--green);"></i> Tags
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">vegan</span>
+                <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">plant-based</span>
+                <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">organic</span>
+                <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">zero-waste</span>
+                <span style="background:var(--green-light);color:var(--green-dark);font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">gluten-free</span>
+                <span style="background:#FEF3C7;color:#92400E;font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">brunch</span>
+                <span style="background:#FEF3C7;color:#92400E;font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">sustainable</span>
+                <span style="background:#FEF3C7;color:#92400E;font-size:.75rem;font-weight:600;padding:.3rem .7rem;border-radius:99px;">local</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social -->
+          <div class="info-card">
+            <div class="info-card-body">
+              <div class="content-card-title" style="margin-bottom:.9rem;">
+                <i class="bi bi-share" style="color:var(--green);"></i> Follow & Share
+              </div>
+              <div class="d-flex gap-2">
+                <a href="#" class="social-btn" style="flex:1;justify-content:center;border-radius:8px;height:38px;">
+                  <i class="bi bi-instagram"></i>
+                </a>
+                <a href="#" class="social-btn" style="flex:1;justify-content:center;border-radius:8px;height:38px;">
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" class="social-btn" style="flex:1;justify-content:center;border-radius:8px;height:38px;">
+                  <i class="bi bi-twitter-x"></i>
+                </a>
+                <a href="#" class="social-btn" style="flex:1;justify-content:center;border-radius:8px;height:38px;">
+                  <i class="bi bi-link-45deg"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /info-sidebar -->
+      </div><!-- /right col -->
+
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     NEARBY LISTINGS
+     ============================================= -->
+<section class="section-pad-sm bg-white">
+  <div class="container">
+    <div class="d-flex align-items-end justify-content-between mb-4">
+      <div>
+        <p class="section-eyebrow">You might also like</p>
+        <h2 class="section-title mb-0" style="font-size:1.5rem;">Nearby listings</h2>
+      </div>
+      <a href="explore.html" style="font-size:.88rem;font-weight:600;color:var(--green);text-decoration:none;">
+        View all <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="listing-card">
+          <div class="listing-card-img">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80" alt="Roots & Remedy" loading="lazy" />
+          </div>
+          <div class="listing-card-body">
+            <div class="listing-location"><i class="bi bi-geo-alt-fill"></i> Portland, OR · 1.4 mi</div>
+            <h3 class="listing-title">Roots & Remedy</h3>
+            <div class="d-flex align-items-center">
+              <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <span class="rating-count">5.0 (87)</span>
+            </div>
+            <p class="listing-desc">Holistic wellness café with herbal tonics and adaptogen lattes.</p>
+            <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="listing-card">
+          <div class="listing-card-img">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Pure & Wild Market" loading="lazy" />
+          </div>
+          <div class="listing-card-body">
+            <div class="listing-location"><i class="bi bi-geo-alt-fill"></i> Portland, OR · 0.6 mi</div>
+            <h3 class="listing-title">Pure & Wild Market</h3>
+            <div class="d-flex align-items-center">
+              <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+              <span class="rating-count">4.6 (411)</span>
+            </div>
+            <p class="listing-desc">Certified organic grocer stocking local produce and bulk goods.</p>
+            <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="listing-card">
+          <div class="listing-card-img">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Terra Yoga" loading="lazy" />
+          </div>
+          <div class="listing-card-body">
+            <div class="listing-location"><i class="bi bi-geo-alt-fill"></i> Portland, OR · 2.0 mi</div>
+            <h3 class="listing-title">Terra Yoga & Movement</h3>
+            <div class="d-flex align-items-center">
+              <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <span class="rating-count">4.9 (530)</span>
+            </div>
+            <p class="listing-desc">Solar-powered yoga studio with community class scholarships.</p>
+            <a href="detail.html" class="btn-view">View Details <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     FOOTER (identical)
+     ============================================= -->
+<footer class="footer-main">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">Green<span>Spot</span></div>
+        <p class="footer-desc">GreenSpot is the world's most trusted directory for eco-friendly, plant-based, and sustainable businesses. Helping conscious consumers find better options since 2018.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-btn"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="explore.html">Browse Listings</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="detail.html">Listing Detail</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <p class="footer-heading">Community</p>
+        <ul class="footer-links">
+          <li><a href="#">Add a Listing</a></li>
+          <li><a href="#">Write a Review</a></li>
+          <li><a href="#">Sustainability Badge</a></li>
+          <li><a href="#">GreenSpot Forum</a></li>
+          <li><a href="#">Advertise</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <p class="footer-heading">Stay in the loop</p>
+        <p style="font-size:.84rem;color:rgba(255,255,255,.45);margin-bottom:.75rem;">Get weekly curated picks, eco tips, and new listings delivered to your inbox.</p>
+        <div class="newsletter-input-group">
+          <input type="email" placeholder="your@email.com" />
+          <button type="button">Subscribe</button>
+        </div>
+        <p style="font-size:.75rem;color:rgba(255,255,255,.25);margin-top:.6rem;">No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2025 GreenSpot, Inc. All rights reserved.</span>
+      <div class="d-flex gap-3 flex-wrap">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

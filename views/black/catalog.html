@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — APEX Nutrition</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="apex-styles.css" />
+</head>
+<body>
+
+<!-- ══════════════════ NAVBAR ══════════════════ -->
+<nav class="navbar navbar-expand-lg apex-nav">
+  <div class="container">
+    <a class="navbar-brand" href="home.html">APEX<span>.</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#apexNav">
+      <i class="fas fa-bars text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="apexNav">
+      <ul class="navbar-nav me-auto ms-3">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="catalog.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Goal Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <input class="nav-search" type="text" placeholder="Search products…" />
+        <button class="nav-icon-btn"><i class="far fa-user"></i></button>
+        <button class="nav-icon-btn" style="position:relative">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-badge">2</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════ PAGE HEADER ══════════════════ -->
+<div class="page-header-banner">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-2">
+        <li class="breadcrumb-item"><a href="home.html">Home</a></li>
+        <li class="breadcrumb-item active">Shop</li>
+      </ol>
+    </nav>
+    <h1 class="page-header-title">Fuel Your Body</h1>
+    <p style="color:rgba(255,255,255,.5); font-size:.9rem; max-width:420px; margin:0">Every formula is third-party tested and transparently dosed.</p>
+  </div>
+</div>
+
+<!-- ══════════════════ CATALOG LAYOUT ══════════════════ -->
+<section class="py-5" style="background:var(--off-white)">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+
+      <!-- ── SIDEBAR ─────────────────────── -->
+      <div class="col-lg-3">
+        <div class="filter-sidebar">
+          <p class="filter-title">Filter Products</p>
+          <div class="accordion" id="filterAccordion">
+
+            <!-- Category -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#catFilter">Category</button>
+              </h2>
+              <div id="catFilter" class="accordion-collapse collapse show" data-bs-parent="#filterAccordion">
+                <div class="accordion-body">
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="c1" checked />
+                    <label class="form-check-label" for="c1">Protein <span style="color:var(--gray-500)">(18)</span></label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="c2" />
+                    <label class="form-check-label" for="c2">Pre-Workout <span style="color:var(--gray-500)">(9)</span></label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="c3" />
+                    <label class="form-check-label" for="c3">Vitamins <span style="color:var(--gray-500)">(14)</span></label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="c4" />
+                    <label class="form-check-label" for="c4">Nootropics <span style="color:var(--gray-500)">(7)</span></label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="c5" />
+                    <label class="form-check-label" for="c5">Recovery <span style="color:var(--gray-500)">(11)</span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Health Goal -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#goalFilter">Health Goal</button>
+              </h2>
+              <div id="goalFilter" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                <div class="accordion-body">
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="g1" />
+                    <label class="form-check-label" for="g1">Muscle Gain</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="g2" />
+                    <label class="form-check-label" for="g2">Energy &amp; Performance</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="g3" />
+                    <label class="form-check-label" for="g3">Immunity</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="g4" />
+                    <label class="form-check-label" for="g4">Sleep &amp; Recovery</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="g5" />
+                    <label class="form-check-label" for="g5">Weight Management</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Price Range -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#priceFilter">Price Range</button>
+              </h2>
+              <div id="priceFilter" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                <div class="accordion-body">
+                  <div class="d-flex justify-content-between price-range-label mb-2">
+                    <span>$0</span><span id="priceVal">$80</span>
+                  </div>
+                  <input type="range" class="form-range" min="0" max="120" value="80" id="priceSlider"
+                    oninput="document.getElementById('priceVal').textContent = '$' + this.value" />
+                  <div class="row g-2 mt-2">
+                    <div class="col-6">
+                      <div class="form-check"><input class="form-check-input" type="checkbox" id="p1" checked /><label class="form-check-label" for="p1">Under $30</label></div>
+                    </div>
+                    <div class="col-6">
+                      <div class="form-check"><input class="form-check-input" type="checkbox" id="p2" /><label class="form-check-label" for="p2">$30–$60</label></div>
+                    </div>
+                    <div class="col-6">
+                      <div class="form-check"><input class="form-check-input" type="checkbox" id="p3" /><label class="form-check-label" for="p3">$60–$90</label></div>
+                    </div>
+                    <div class="col-6">
+                      <div class="form-check"><input class="form-check-input" type="checkbox" id="p4" /><label class="form-check-label" for="p4">$90+</label></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dietary Preference -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#dietFilter">Dietary Preference</button>
+              </h2>
+              <div id="dietFilter" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                <div class="accordion-body">
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="d1" />
+                    <label class="form-check-label" for="d1">Vegan</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="d2" />
+                    <label class="form-check-label" for="d2">Keto-Friendly</label>
+                  </div>
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="d3" />
+                    <label class="form-check-label" for="d3">Gluten-Free</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="d4" />
+                    <label class="form-check-label" for="d4">Dairy-Free</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /accordion -->
+
+          <button class="btn-apex btn-apex-primary w-100 mt-3" style="justify-content:center">Apply Filters</button>
+          <button class="btn-apex btn-apex-outline w-100 mt-2" style="color:var(--gray-500); border-color:var(--gray-300); justify-content:center; font-size:.75rem">Clear All</button>
+        </div>
+      </div>
+
+      <!-- ── PRODUCT GRID ──────────────────── -->
+      <div class="col-lg-9">
+
+        <!-- Utility Bar -->
+        <div class="catalog-util-bar">
+          <span class="results-count">Showing <strong>12</strong> of 59 products</span>
+          <div class="d-flex align-items-center gap-2">
+            <label style="font-size:.82rem; color:var(--gray-500)">Sort by:</label>
+            <select class="sort-select">
+              <option>Popularity</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest First</option>
+              <option>Best Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Grid -->
+        <div class="row g-4">
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=500&q=80" alt="Whey Isolate Pro" />
+                <span class="badge-card badge-best">Best Seller</span>
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Protein</p>
+                <p class="product-name">Premium Whey Isolate Pro</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="stars-count">(1,482)</span></div>
+                <div class="product-price">$54.99 <span class="old-price">$64.99</span></div>
+                <a href="product.html"><button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500&q=80" alt="Omega-3 Elite" />
+                <span class="badge-card badge-new">New</span>
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Wellness</p>
+                <p class="product-name">Omega-3 Elite Triple Strength</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span class="stars-count">(834)</span></div>
+                <div class="product-price">$39.99</div>
+                <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Pre-Workout XERO" />
+                <span class="badge-card badge-sale">Sale</span>
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Pre-Workout</p>
+                <p class="product-name">Pre-Workout XERO Formula</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="stars-count">(2,103)</span></div>
+                <div class="product-price">$44.99 <span class="old-price">$52.99</span></div>
+                <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=500&q=80" alt="Vegan Multi" />
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Vitamins</p>
+                <p class="product-name">Complete Vegan Multivitamin</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span class="stars-count">(612)</span></div>
+                <div class="product-price">$34.99</div>
+                <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?w=500&q=80" alt="Focus Stack" />
+                <span class="badge-card badge-new">New</span>
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Nootropics</p>
+                <p class="product-name">Neural Focus Stack Premium</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span class="stars-count">(389)</span></div>
+                <div class="product-price">$49.99</div>
+                <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80" alt="BCAA Recovery" />
+                <span class="badge-card badge-sale">Sale</span>
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Recovery</p>
+                <p class="product-name">BCAA Endurance + Recovery</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span class="stars-count">(927)</span></div>
+                <div class="product-price">$37.99 <span class="old-price">$45.00</span></div>
+                <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=500&q=80" alt="Vitamin D3 K2" />
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Vitamins</p>
+                <p class="product-name">Vitamin D3 + K2 Complex</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="stars-count">(1,200)</span></div>
+                <div class="product-price">$29.99</div>
+                <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-xl-4">
+            <div class="product-card">
+              <div class="product-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500&q=80" alt="Creatine Mono" />
+                <span class="badge-card badge-best">Best Seller</span>
+              </div>
+              <div class="product-card-body">
+                <p class="product-cat-tag">Performance</p>
+                <p class="product-name">Creatine Monohydrate Ultra</p>
+                <div class="d-flex align-items-center stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="stars-count">(3,041)</span></div>
+                <div class="product-price">$24.99</div>
+                <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /row -->
+
+        <!-- Pagination -->
+        <nav class="mt-5 d-flex justify-content-center">
+          <ul class="pagination apex-pagination">
+            <li class="page-item disabled"><a class="page-link" href="#"><i class="fas fa-chevron-left"></i></a></li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">4</a></li>
+            <li class="page-item"><a class="page-link" href="#"><i class="fas fa-chevron-right"></i></a></li>
+          </ul>
+        </nav>
+
+      </div><!-- /col product grid -->
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="apex-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <span class="footer-logo">APEX<span>.</span></span>
+        <p class="footer-tagline">Formulated with precision. Backed by science. Designed for those who refuse to settle.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Shop</p>
+        <ul class="footer-links">
+          <li><a href="catalog.html">All Products</a></li>
+          <li><a href="#">Protein</a></li>
+          <li><a href="#">Vitamins</a></li>
+          <li><a href="#">Pre-Workout</a></li>
+          <li><a href="#">Bundles</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Support</p>
+        <ul class="footer-links">
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <p class="footer-heading">Join the Wellness Club</p>
+        <p style="font-size:.82rem; color:rgba(255,255,255,.45); margin-bottom:.75rem">Get 10% off your first order, plus weekly science-backed tips.</p>
+        <div class="newsletter-form">
+          <input class="newsletter-input" type="email" placeholder="your@email.com" />
+          <button class="newsletter-btn">Join</button>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider" />
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 footer-bottom">
+      <p class="mb-0">© 2026 APEX Nutrition. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#" style="color:rgba(255,255,255,.3); font-size:.73rem">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,.3); font-size:.73rem">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

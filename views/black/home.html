@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX Nutrition — Pure Science. Peak Performance.</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="apex-styles.css" />
+</head>
+<body>
+
+<!-- ══════════════════ NAVBAR ══════════════════ -->
+<nav class="navbar navbar-expand-lg apex-nav">
+  <div class="container">
+    <a class="navbar-brand" href="home.html">APEX<span>.</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#apexNav">
+      <i class="fas fa-bars text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="apexNav">
+      <ul class="navbar-nav me-auto ms-3">
+        <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Goal Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <input class="nav-search" type="text" placeholder="Search products…" />
+        <button class="nav-icon-btn"><i class="far fa-user"></i></button>
+        <button class="nav-icon-btn" style="position:relative">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-badge">2</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════ TRUST BAR ══════════════════ -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="row g-2">
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="fas fa-flask"></i> Science-Backed Formulas</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="fas fa-leaf"></i> 100% Vegan Options</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="fas fa-truck"></i> Free Shipping over $50</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="trust-item"><i class="fas fa-star"></i> 10,000+ Five-Star Reviews</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section class="hero-section">
+  <div class="container position-relative" style="z-index:2">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <p class="hero-eyebrow">Clinically Dosed Supplements</p>
+        <h1 class="hero-headline">Pure Science.<br /><em>Peak Performance.</em></h1>
+        <p class="hero-sub">Formulated by nutritional scientists. Every ingredient chosen for measurable impact — no fillers, no compromises, no guesswork.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="catalog.html" class="btn-apex btn-apex-primary">
+            <i class="fas fa-bolt"></i> Shop Best Sellers
+          </a>
+          <a href="#" class="btn-apex btn-apex-outline">
+            <i class="fas fa-bullseye"></i> Take the Goal Quiz
+          </a>
+        </div>
+        <div class="mt-4 d-flex align-items-center gap-3" style="font-size:.82rem; color:rgba(255,255,255,.5)">
+          <span><i class="fas fa-check-circle me-1" style="color:var(--mint)"></i>Third-party tested</span>
+          <span><i class="fas fa-check-circle me-1" style="color:var(--mint)"></i>GMP certified</span>
+          <span><i class="fas fa-check-circle me-1" style="color:var(--mint)"></i>No artificial colours</span>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=700&q=80"
+            alt="APEX Premium Supplement Range"
+            class="hero-product-img"
+          />
+          <!-- floating cards -->
+          <div class="hero-floating-card card-top">
+            <div class="hfc-icon"><i class="fas fa-award"></i></div>
+            <div class="hfc-text"><strong>NSF Certified</strong>Independently verified purity</div>
+          </div>
+          <div class="hero-floating-card card-bot">
+            <div class="hfc-icon"><i class="fas fa-users"></i></div>
+            <div class="hfc-text"><strong>240,000+ customers</strong>And growing every day</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CATEGORIES ══════════════════ -->
+<section class="py-5" style="background:var(--off-white)">
+  <div class="container">
+    <div class="mb-4">
+      <span class="section-eyebrow">Browse by Goal</span>
+      <h2 class="section-title">Find What You Need</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <a class="cat-tile" href="catalog.html">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80" alt="Protein & Endurance" />
+          <div class="cat-tile-overlay">
+            <span class="cat-tile-sub">For athletes</span>
+            <span class="cat-tile-label">Protein &<br/>Endurance</span>
+            <div class="cat-tile-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a class="cat-tile" href="catalog.html">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=600&q=80" alt="Vitamins & Wellness" />
+          <div class="cat-tile-overlay">
+            <span class="cat-tile-sub">Daily essentials</span>
+            <span class="cat-tile-label">Vitamins &<br/>Wellness</span>
+            <div class="cat-tile-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a class="cat-tile" href="catalog.html">
+          <img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?w=600&q=80" alt="Focus & Nootropics" />
+          <div class="cat-tile-overlay">
+            <span class="cat-tile-sub">Mental edge</span>
+            <span class="cat-tile-label">Focus &<br/>Nootropics</span>
+            <div class="cat-tile-arrow"><i class="fas fa-arrow-right"></i></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ BEST SELLERS ══════════════════ -->
+<section class="py-5">
+  <div class="container">
+    <div class="d-flex align-items-end justify-content-between mb-4 flex-wrap gap-3">
+      <div>
+        <span class="section-eyebrow">Customer Favourites</span>
+        <h2 class="section-title mb-0">Best Sellers</h2>
+      </div>
+      <a href="catalog.html" class="btn-apex btn-apex-dark">View All Products</a>
+    </div>
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=500&q=80" alt="Whey Isolate Pro" />
+            <span class="badge-card badge-best">Best Seller</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-cat-tag">Protein</p>
+            <p class="product-name">Premium Whey Isolate Pro</p>
+            <div class="d-flex align-items-center stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span class="stars-count">(1,482)</span>
+            </div>
+            <div class="product-price">$54.99 <span class="old-price">$64.99</span></div>
+            <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500&q=80" alt="Omega-3 Elite" />
+            <span class="badge-card badge-new">New</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-cat-tag">Wellness</p>
+            <p class="product-name">Omega-3 Elite — Triple Strength</p>
+            <div class="d-flex align-items-center stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span class="stars-count">(834)</span>
+            </div>
+            <div class="product-price">$39.99</div>
+            <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Pre-Workout X" />
+            <span class="badge-card badge-sale">Sale</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-cat-tag">Pre-Workout</p>
+            <p class="product-name">Pre-Workout XERO Formula</p>
+            <div class="d-flex align-items-center stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span class="stars-count">(2,103)</span>
+            </div>
+            <div class="product-price">$44.99 <span class="old-price">$52.99</span></div>
+            <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=500&q=80" alt="Vegan Multivitamin" />
+          </div>
+          <div class="product-card-body">
+            <p class="product-cat-tag">Vitamins</p>
+            <p class="product-name">Complete Vegan Multivitamin</p>
+            <div class="d-flex align-items-center stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span class="stars-count">(612)</span>
+            </div>
+            <div class="product-price">$34.99</div>
+            <button class="btn-add-cart mt-3 w-100"><i class="fas fa-cart-plus me-1"></i> Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ SOCIAL PROOF BAND ══════════════════ -->
+<section class="py-4" style="background:var(--midnight)">
+  <div class="container text-center">
+    <p class="mb-1" style="font-size:.75rem; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,.4); font-family:'Montserrat',sans-serif; font-weight:700">Trusted by Athletes Worldwide</p>
+    <div class="d-flex align-items-center justify-content-center gap-4 mt-2 flex-wrap">
+      <span style="color:rgba(255,255,255,.25); font-size:1.4rem; font-family:'Montserrat',sans-serif; font-weight:900; letter-spacing:-1px">NIKE</span>
+      <span style="color:rgba(255,255,255,.25); font-size:1.4rem; font-family:'Montserrat',sans-serif; font-weight:900">ADIDAS</span>
+      <span style="color:rgba(255,255,255,.25); font-size:1.4rem; font-family:'Montserrat',sans-serif; font-weight:900">PELOTON</span>
+      <span style="color:rgba(255,255,255,.25); font-size:1.4rem; font-family:'Montserrat',sans-serif; font-weight:900">STRAVA</span>
+      <span style="color:rgba(255,255,255,.25); font-size:1.4rem; font-family:'Montserrat',sans-serif; font-weight:900">LULULEMON</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="apex-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <span class="footer-logo">APEX<span>.</span></span>
+        <p class="footer-tagline">Formulated with precision. Backed by science. Designed for those who refuse to settle.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Shop</p>
+        <ul class="footer-links">
+          <li><a href="catalog.html">All Products</a></li>
+          <li><a href="#">Protein</a></li>
+          <li><a href="#">Vitamins</a></li>
+          <li><a href="#">Pre-Workout</a></li>
+          <li><a href="#">Bundles</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Company</p>
+        <ul class="footer-links">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Science & Research</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <p class="footer-heading">Join the Wellness Club</p>
+        <p style="font-size:.82rem; color:rgba(255,255,255,.45); margin-bottom:.75rem">Get 10% off your first order, plus weekly science-backed tips.</p>
+        <div class="newsletter-form">
+          <input class="newsletter-input" type="email" placeholder="your@email.com" />
+          <button class="newsletter-btn">Join</button>
+        </div>
+        <p style="font-size:.7rem; color:rgba(255,255,255,.28); margin-top:.65rem"><i class="fas fa-lock me-1"></i>No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+    <hr class="footer-divider" />
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 footer-bottom">
+      <p class="mb-0">© 2026 APEX Nutrition. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#" style="color:rgba(255,255,255,.3); font-size:.73rem">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,.3); font-size:.73rem">Terms of Service</a>
+        <a href="#" style="color:rgba(255,255,255,.3); font-size:.73rem">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
